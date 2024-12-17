@@ -1,4 +1,4 @@
-# 手順 (order)
+# Step
 
 1. Login npm
 
