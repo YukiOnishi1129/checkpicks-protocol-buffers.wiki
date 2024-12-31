@@ -15,3 +15,6 @@ git tag checkpicks-rpc-go/v1.0.1
 
 git push origin checkpicks-rpc-go/v1.0.1
 ```
+
+
+GOPROXY=direct go list -m github.com/YukiOnishi1129/checkpicks-protocol-buffers/checkpicks-rpc-go@HEAD
